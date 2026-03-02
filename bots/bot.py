@@ -5,9 +5,9 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.enums import ChatMemberStatus
 
 # ====== НАСТРОЙКИ ======
-TOKEN = "8226431656:AAEddEvAv8JwIEiv7-SHYPdYuxxsvvIpOME"
-CHANNEL_USERNAME = "@filsms"
-ADMIN_ID = 1016154074  # вставь свой Telegram ID
+TOKEN = ""
+CHANNEL_USERNAME = "@"
+ADMIN_ID =   # вставь свой Telegram ID
 # ========================
 
 bot = Bot(token=TOKEN)
@@ -138,4 +138,5 @@ async def main():
 
 
 if __name__ == "__main__":
+
     asyncio.run(main())
